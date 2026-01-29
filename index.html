@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joc cu Gamey!</title>
+</head>
+<body>
+    <center><h1>Ghiceste brainrotul la care se gandeste Gamey!</h1></center>
+    <h2><i>Indiciu: Contine doua cuvinte, intre ele lasat spatiu, sunt scrise cu litera mica, in total sunt formate din 12 litere.</i></h2>
+    <input type="text" id="sderf" placeholder="Introdu numele">
+    <button onclick="showAlert()">Verifica</button>
+    <br>
+    <br>
+    <a href="https://www.youtube.com/watch?v=T_NKi5KHUdI&list=RDT_NKi5KHUdI&start_radio=1">Indiciu</a>
+    <br>
+    <a href="index.html">Inapoi pe site</a>
+    <script>
+        function showAlert() {
+            const searchTerm = document.getElementById('sderf').value;
+            if(searchTerm === ""){
+                alert('Scrie numele brainrotului!')
+            }
+            else if(searchTerm === "lirili larila"){
+                alert('Iupiii!!! Ai ghicit brainrotul!')
+              }
+            else{
+                alert('Nu ai ghicit brainrotul! Esti cooked!')
+            }
+        }
+    </script>
+</body>
+</html>
